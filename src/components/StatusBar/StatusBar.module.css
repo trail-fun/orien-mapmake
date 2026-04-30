@@ -1,0 +1,80 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+  height: 32px;
+  background: #111;
+  border-top: 1px solid #333;
+  font-size: 12px;
+  color: #888;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.mode {
+  font-weight: 600;
+  color: #aaa;
+  white-space: nowrap;
+}
+
+.mode.drawing {
+  color: #4da6ff;
+}
+
+.symbol {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #ccc;
+  white-space: nowrap;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  flex-shrink: 0;
+}
+
+.selection {
+  color: #f0a040;
+  white-space: nowrap;
+}
+
+.hint {
+  color: #555;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spacer { flex: 1; }
+
+.histBtn {
+  background: transparent;
+  border: 1px solid #333;
+  border-radius: 3px;
+  color: #888;
+  padding: 2px 8px;
+  font-size: 11px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.1s, color 0.1s;
+}
+
+.histBtn:hover:not(.disabled) {
+  background: #2a2a2a;
+  color: #ccc;
+}
+
+.histBtn.disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.count {
+  color: #555;
+  white-space: nowrap;
+}

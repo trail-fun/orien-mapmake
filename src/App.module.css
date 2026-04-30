@@ -1,0 +1,20 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #121212;
+  color: #ddd;
+  font-family: 'Segoe UI', 'Noto Sans JP', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.mapArea {
+  flex: 1;
+  overflow: hidden;
+}

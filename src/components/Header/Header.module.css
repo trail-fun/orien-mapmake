@@ -1,0 +1,106 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  height: 48px;
+  background: #1a1a2e;
+  border-bottom: 1px solid #333;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.titleArea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.logo {
+  font-size: 17px;
+  font-weight: 700;
+  color: #4da6ff;
+  letter-spacing: 0.05em;
+}
+
+.courseName {
+  font-size: 14px;
+  color: #ccc;
+  padding: 3px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition: border-color 0.15s;
+}
+.courseName:hover { border-color: #555; }
+
+.nameInput {
+  font-size: 14px;
+  color: #eee;
+  background: #2a2a3e;
+  border: 1px solid #4da6ff;
+  border-radius: 4px;
+  padding: 3px 6px;
+  width: 160px;
+}
+.nameInput:focus { outline: none; }
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.groupLabel {
+  font-size: 11px;
+  color: #666;
+  white-space: nowrap;
+}
+
+.select {
+  background: #252535;
+  border: 1px solid #444;
+  border-radius: 4px;
+  color: #ccc;
+  font-size: 12px;
+  padding: 4px 6px;
+  cursor: pointer;
+  max-width: 150px;
+}
+.select:focus { outline: none; border-color: #4da6ff; }
+
+.btn {
+  padding: 4px 10px;
+  background: #252535;
+  border: 1px solid #444;
+  border-radius: 4px;
+  color: #bbb;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.1s;
+}
+.btn:hover:not(:disabled) { background: #333; color: #fff; }
+.btn:disabled { opacity: 0.35; cursor: default; }
+
+.btnActive {
+  background: #6b21a8;
+  border-color: #a855f7;
+  color: #e9d5ff;
+}
+.btnActive:hover:not(:disabled) { background: #7c3aed; }
+
+.btnPdf {
+  background: #1a3a5c;
+  border-color: #3d9be9;
+  color: #9dd4ff;
+}
+.btnPdf:hover { background: #1e4a72; color: #fff; }
+
+.spacer { flex: 1; }
